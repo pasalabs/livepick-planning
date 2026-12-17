@@ -16,7 +16,7 @@
 | [LivePick Insights](../02-services/insights/) | 콘텐츠 분석가 | 콘텐츠 및 채널별 성과 분석 | 11 |
 | [LivePick Developers](../02-services/developers/) | 외부 개발자 | API·웹훅 및 외부 시스템 연동 관리 | 12 |
 
-운영 대행자는 맡은 업무에 따라 Manager, CMS, Studio 등에 접근한다. 한 사용자가 여러 역할을 겸할 수 있다.
+운영 대행은 참여 유형이다. 위임받은 범위에서 부여된 업무 역할에 따라 Manager, CMS, Studio 등에 접근한다. 한 사용자가 여러 역할을 겸할 수 있다.
 
 ## 확정된 기능 영역
 

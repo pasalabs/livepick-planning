@@ -18,4 +18,4 @@
 
 고객사는 일반 시청자가 LivePick Play에서 콘텐츠를 시청할 때 로그인을 요구할지 선택할 수 있다.
 
-[고객사와 작업 공간](organization-workspace.md) · [사용자 역할과 담당 업무](user-roles.md)
+[보안 및 감사 로그](security-audit-policy.md) · [고객사와 작업 공간](organization-workspace.md) · [사용자 역할과 담당 업무](user-roles.md)

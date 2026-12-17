@@ -33,4 +33,4 @@
 - 하나의 Collection에 여러 Clip과 Highlight를 함께 등록할 수 있다.
 - 같은 Clip이나 Highlight를 여러 Collection에 등록할 수 있다.
 
-[이벤트 관리 정책](event-policy.md) · [고객사와 작업 공간](organization-workspace.md) · [사용자 권한 관리](access-control.md)
+[콘텐츠 검수 및 승인 정책](approval-policy.md) · [이벤트 관리 정책](event-policy.md) · [고객사와 작업 공간](organization-workspace.md) · [사용자 권한 관리](access-control.md)

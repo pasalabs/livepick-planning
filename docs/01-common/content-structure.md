@@ -10,7 +10,7 @@
 | Event | 원본 영상에 연결된 주요 사건이나 장면 정보 |
 | [Clip](clip-policy.md) | 하나의 원본 영상에서 특정 구간을 선택해 제작한 영상 |
 | [Highlight](highlight-policy.md) | 기존 클립이나 원본에서 선택한 여러 구간을 조합해 제작한 하나의 영상 |
-| Collection | 목적에 따라 콘텐츠를 묶은 목록 |
+| [Collection](collection-policy.md) | 목적에 따라 클립과 하이라이트를 묶은 목록 |
 
 예를 들어 골 장면 세 개를 이어 붙인 영상은 Highlight이고, 골 장면 영상 세 개를 개별로 선택해 볼 수 있도록 묶은 목록은 Collection이다.
 

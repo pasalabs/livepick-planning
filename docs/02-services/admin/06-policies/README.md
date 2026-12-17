@@ -15,6 +15,10 @@
 
 여러 역할을 겸할 때는 [공통 권한 정책](../../../01-common/access-control.md)을 따른다. 본인 제작물은 [Workspace 승인 정책](../../../01-common/approval-policy.md)에서 허용한 경우에만 직접 승인할 수 있다.
 
-2차에는 [로드맵](../../../04-roadmap/README.md)에 따라 고객 운영 기능을 Manager와 CMS로 분리한다.
+## 검수 및 배포
+
+승인자는 Studio에서 승인을 요청한 버전을 Admin에서 미리 보고 승인하거나 반려한다. 반려할 때는 사유를 입력한다. 배포자는 [승인된 버전만 배포](../../../01-common/distribution-policy.md)한다.
+
+2차에는 [로드맵](../../../04-roadmap/README.md)에 따라 검수·승인·배포 기능을 CMS로 이전한다.
 
 [Admin 전체 목차](../)

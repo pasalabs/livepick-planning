@@ -18,6 +18,6 @@
 | 버전 관리 | 편집 이력과 버전별 인코딩 결과를 관리한다. |
 | 검수·승인 | 제작자는 승인을 요청하고 승인자는 하이라이트를 검수해 승인하거나 반려할 수 있다. |
 | 다운로드 | 다운로드 권한이 있는 사용자는 하이라이트를 내려받을 수 있다. |
-| 배포 | LivePick Play와 외부 채널에 승인된 하이라이트를 배포할 수 있다. |
+| [배포](distribution-policy.md) | LivePick Play와 외부 채널에 승인된 하이라이트를 배포할 수 있다. |
 
 [검수 및 승인 정책](approval-policy.md) · [콘텐츠 관리 구조](content-structure.md) · [원본 영상 관리 정책](source-policy.md) · [클립 관리 정책](clip-policy.md)

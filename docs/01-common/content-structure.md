@@ -7,7 +7,7 @@
 | Workspace | 콘텐츠와 접근 권한을 관리하는 최상위 작업 공간 |
 | Project | 대회, 프로그램, 캠페인 등 업무 목적에 따라 콘텐츠를 관리하는 단위 |
 | Source | 실시간으로 수신하거나 파일로 업로드한 원본 영상 |
-| Event | 영상 분석으로 추출한 주요 사건이나 장면 정보 |
+| Event | 원본 영상에 연결된 주요 사건이나 장면 정보 |
 | Clip | 특정 영상 구간으로 제작한 영상 |
 | Highlight | 여러 구간을 조합해 제작한 하나의 영상 |
 | Collection | 목적에 따라 콘텐츠를 묶은 목록 |
@@ -33,4 +33,4 @@
 - 하나의 Collection에 여러 Clip과 Highlight를 함께 등록할 수 있다.
 - 같은 Clip이나 Highlight를 여러 Collection에 등록할 수 있다.
 
-[고객사와 작업 공간](organization-workspace.md) · [사용자 권한 관리](access-control.md)
+[이벤트 관리 정책](event-policy.md) · [고객사와 작업 공간](organization-workspace.md) · [사용자 권한 관리](access-control.md)

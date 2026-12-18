@@ -1,6 +1,6 @@
 # LivePick 권한 정책 종합 검토
 
-2026-12-18 · 7개 서비스 · 역할·참여 유형·시청자 구분과 권한 적용 기준
+2026-12-19 · 7개 서비스 · 역할·참여 유형·시청자 구분과 권한 적용 기준
 
 ## 검토 결과
 
@@ -20,7 +20,7 @@
 
 | 단계 | 정책 | 검증 초점 |
 |---|---|---|
-| 1차 | [Admin](../02-services/admin/06-policies/) | [ADM-REQ-001~015](../02-services/admin/07-validation/) · 계정 격리, 상속, 콘텐츠, 참여, 변경, 감사, 사용자 지정 역할 |
+| 1차 | [Admin](../02-services/admin/06-policies/) | [ADM-REQ-001~016](../02-services/admin/07-validation/) · 계정 격리, 상속, 콘텐츠, 참여, 변경, 감사, 사용자 지정 역할 |
 | 1차 | [Studio](../02-services/studio/06-policies/) | [제작자와 외부 크리에이터](../02-services/studio/07-validation/) · 복제, 원본·결과물 다운로드, 템플릿 |
 | 1차 | [Play](../02-services/play/06-policies/) | [시청 조건](../02-services/play/07-validation/) · 공개 상태, 로그인, 승인 취소 |
 | 2차 | [Manager](../02-services/manager/06-policies/) | [MGR-REQ-001~005](../02-services/manager/07-validation/) · MFA, 위임, 프로젝트와 감사 권한 |
@@ -35,6 +35,8 @@
 ## 사용자 지정 역할 수정·삭제 · 확정
 
 [공통 역할 상태](access-control.md#공통-역할-상태-상속)는 Organization 기본 상태와 Workspace 제한 중 더 엄격한 쪽을 적용한다. 프로젝트에는 별도 상태를 두지 않는다.
+
+[프로젝트 대체 역할의 비활성화](access-control.md#프로젝트-대체-역할-비활성화)는 대체 설정을 유지한다. 대체 설정의 유효기간이 만료되면 참여가 유효한 경우 현재 Workspace 역할을 상속한다.
 
 [신규 부여 중지](access-control.md#사용자-지정-역할-상태)는 기존 권한을 유지한다. 비활성화는 배정을 남기고 해당 역할의 권한을 중지한다. 재활성화해도 만료·회수된 권한은 복원되지 않는다.
 

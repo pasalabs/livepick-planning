@@ -14,7 +14,7 @@
 
 | 서비스 | 담당 기능 |
 |---|---|
-| [Admin](../02-services/admin/06-policies/) | 고객사·조직·사용자·권한 관리(Workspace 역할 상속 및 프로젝트별 역할 변경 포함), 콘텐츠 수집·관리, AI 분석, 검수·승인·배포 |
+| [Admin](../02-services/admin/06-policies/) | 고객사·조직·사용자·권한 관리(프로젝트별 기본 상속·역할 추가·역할 대체 포함), 콘텐츠 수집·관리, AI 분석, 검수·승인·배포 |
 | [Studio](../02-services/studio/06-policies/) | 콘텐츠 탐색·제작·편집, 승인 요청·결과 확인, 인코딩, 다운로드 |
 | [Play](../02-services/play/06-policies/) | 승인된 콘텐츠 중 Play에 공개 중인 버전 탐색·시청 |
 

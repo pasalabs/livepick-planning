@@ -20,7 +20,7 @@
 
 | 단계 | 정책 | 검증 초점 |
 |---|---|---|
-| 1차 | [Admin](../02-services/admin/06-policies/) | [ADM-REQ-001~013](../02-services/admin/07-validation/) · 계정 격리, 상속, 콘텐츠, 참여, 변경, 감사, 사용자 지정 역할 |
+| 1차 | [Admin](../02-services/admin/06-policies/) | [ADM-REQ-001~014](../02-services/admin/07-validation/) · 계정 격리, 상속, 콘텐츠, 참여, 변경, 감사, 사용자 지정 역할 |
 | 1차 | [Studio](../02-services/studio/06-policies/) | [제작자와 외부 크리에이터](../02-services/studio/07-validation/) · 복제, 원본·결과물 다운로드, 템플릿 |
 | 1차 | [Play](../02-services/play/06-policies/) | [시청 조건](../02-services/play/07-validation/) · 공개 상태, 로그인, 승인 취소 |
 | 2차 | [Manager](../02-services/manager/06-policies/) | [MGR-REQ-001~005](../02-services/manager/07-validation/) · MFA, 위임, 프로젝트와 감사 권한 |
@@ -33,6 +33,8 @@
 [재인증 결과 재사용 기준](security-audit-policy.md#재인증-결과-재사용-범위)에 따라 10분 동안 인증 범위 내 축소와 형식·정렬 변경을 허용한다. 범위 확대, 고객사 변경, 내부 상세 사유 추가는 재인증한다.
 
 ## 사용자 지정 역할 수정·삭제 · 확정
+
+[신규 부여 중지](access-control.md#사용자-지정-역할-상태)는 기존 권한을 유지한다. 비활성화는 배정을 남기고 해당 역할의 권한을 중지한다. 재활성화해도 만료·회수된 권한은 복원되지 않는다.
 
 [버전 보관](access-control.md#사용자-지정-역할-버전-보관)은 역할의 삭제 여부로 구분한다. 사용 중이거나 미사용인 역할은 전체 버전을 보관하고, 삭제된 역할의 이력은 감사 로그 보관 정책을 따른다.
 

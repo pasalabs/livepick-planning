@@ -14,7 +14,7 @@
 | [LivePick Studio](../02-services/studio/) | 콘텐츠 제작자·외부 크리에이터 | 콘텐츠 제작·편집 | 6, 7 |
 | [LivePick Play](../02-services/play/) | 일반 시청자 | 콘텐츠 탐색·시청 | 10 |
 | [LivePick Insights](../02-services/insights/) | 콘텐츠 분석가 | 콘텐츠 및 채널별 성과 분석 | 11 |
-| [LivePick Developers](../02-services/developers/) | 외부 개발자 | API·웹훅 및 외부 시스템 연동 관리 | 12 |
+| [LivePick Developers](../02-services/developers/) | 개발자(Developer) | API·웹훅 및 외부 시스템 연동 관리 | 12 |
 
 운영 대행은 참여 유형이다. 위임받은 범위에서 부여된 업무 역할에 따라 Manager, CMS, Studio 등에 접근한다. 한 사용자가 여러 역할을 겸할 수 있다.
 
@@ -35,11 +35,10 @@
 | 11 | 성과 분석 | 조회수, 시청 통계, 채널별 성과 분석 |
 | 12 | 외부 연동 | API와 웹훅(Webhook)을 통한 외부 시스템 연동 |
 
-[사용자 역할과 담당 업무](../01-common/user-roles.md)
+[사용자 역할과 서비스별 기본 접근 범위](../01-common/user-roles.md)
 
 ## 미정
 
-- 역할별 세부 접근 권한
 - 단계별 세부 기능과 출시 일정
 
 [서비스 정의](service-definition.md) · [핵심 가치](core-values.md)

@@ -1,6 +1,6 @@
 # LivePick 서비스 구성
 
-2026-12-17 · LivePick 전체 서비스
+2026-12-18 · LivePick 전체 서비스
 
 1차에는 Admin이 Manager와 CMS의 필수 고객 운영 기능을 담당한다. 2차부터 아래와 같이 분리한다. [단계별 서비스 범위](../04-roadmap/)
 
@@ -10,7 +10,7 @@
 |---|---|---|---|
 | [LivePick Admin](../02-services/admin/) | 서비스 관리자 | 고객사·계약·요금제·사용량 및 시스템 관리 | 1 |
 | [LivePick Manager](../02-services/manager/) | 고객사 관리자·운영자 | 조직·권한 관리, 콘텐츠 수집 및 AI 분석 관리 | 2, 3, 5 |
-| [LivePick CMS](../02-services/cms/) | 콘텐츠 관리 담당자·승인자·배포자 | 콘텐츠 관리·검수·승인·배포 | 4, 8, 9 |
+| [LivePick CMS](../02-services/cms/) | 고객사 운영자·콘텐츠 승인자·배포자 | 콘텐츠 관리·검수·승인·배포 | 4, 8, 9 |
 | [LivePick Studio](../02-services/studio/) | 콘텐츠 제작자·외부 크리에이터 | 콘텐츠 제작·편집 | 6, 7 |
 | [LivePick Play](../02-services/play/) | 일반 시청자 | 콘텐츠 탐색·시청 | 10 |
 | [LivePick Insights](../02-services/insights/) | 콘텐츠 분석가 | 콘텐츠 및 채널별 성과 분석 | 11 |

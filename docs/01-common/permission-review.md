@@ -20,7 +20,7 @@
 
 | 단계 | 정책 | 검증 초점 |
 |---|---|---|
-| 1차 | [Admin](../02-services/admin/06-policies/) | [ADM-REQ-001~009](../02-services/admin/07-validation/) · 계정 격리, 상속, 콘텐츠, 참여, 변경, 감사, 사용자 지정 역할 |
+| 1차 | [Admin](../02-services/admin/06-policies/) | [ADM-REQ-001~010](../02-services/admin/07-validation/) · 계정 격리, 상속, 콘텐츠, 참여, 변경, 감사, 사용자 지정 역할 |
 | 1차 | [Studio](../02-services/studio/06-policies/) | [제작자와 외부 크리에이터](../02-services/studio/07-validation/) · 복제, 원본·결과물 다운로드, 템플릿 |
 | 1차 | [Play](../02-services/play/06-policies/) | [시청 조건](../02-services/play/07-validation/) · 공개 상태, 로그인, 승인 취소 |
 | 2차 | [Manager](../02-services/manager/06-policies/) | [MGR-REQ-001~005](../02-services/manager/07-validation/) · MFA, 위임, 프로젝트와 감사 권한 |
@@ -32,11 +32,14 @@
 
 [재인증 결과 재사용 기준](security-audit-policy.md#재인증-결과-재사용-범위)에 따라 10분 동안 인증 범위 내 축소와 형식·정렬 변경을 허용한다. 범위 확대, 고객사 변경, 내부 상세 사유 추가는 재인증한다.
 
+## 사용자 지정 역할 삭제 · 확정
+
+고객사 관리자는 [공통·전용 역할](access-control.md#사용자-지정-역할-관리-범위)의 영향을 확인하고 배정을 대체하거나 회수한 뒤 [삭제](access-control.md#사용자-지정-역할-삭제)한다. 삭제 사유는 필수이며 기존 이력은 유지한다.
+
 ## 미정 사항
 
 | 우선 검토 항목 | 확정된 범위 | 추가로 결정할 사항 |
 |---|---|---|
-| 사용자 지정 역할 | 고객사 관리자가 [공통·전용 역할](access-control.md#사용자-지정-역할-관리-범위)을 생성·수정·삭제한다. [권한 상한](access-control.md#사용자-지정-역할-권한-상한)은 동일하며 프로젝트에서는 기존 역할만 선택한다. | 사용 중인 역할을 삭제할 때의 처리 |
 | 인증 세부 기준 | 필수 MFA 대상과 회수 즉시 반영 | 세션 만료 시간, MFA 복구 절차, Developers 추가 인증 대상 작업 |
 | 외부 연동 | 사용자 권한과 API Key 권한 분리 | 키에 허용할 데이터 범위의 설정 단위 |
 

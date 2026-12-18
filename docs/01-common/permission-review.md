@@ -20,7 +20,7 @@
 
 | 단계 | 정책 | 검증 초점 |
 |---|---|---|
-| 1차 | [Admin](../02-services/admin/06-policies/) | [ADM-REQ-001~007](../02-services/admin/07-validation/) · 계정 격리, 상속, 콘텐츠, 참여, 변경, 감사, 사용자 지정 역할 |
+| 1차 | [Admin](../02-services/admin/06-policies/) | [ADM-REQ-001~008](../02-services/admin/07-validation/) · 계정 격리, 상속, 콘텐츠, 참여, 변경, 감사, 사용자 지정 역할 |
 | 1차 | [Studio](../02-services/studio/06-policies/) | [제작자와 외부 크리에이터](../02-services/studio/07-validation/) · 복제, 원본·결과물 다운로드, 템플릿 |
 | 1차 | [Play](../02-services/play/06-policies/) | [시청 조건](../02-services/play/07-validation/) · 공개 상태, 로그인, 승인 취소 |
 | 2차 | [Manager](../02-services/manager/06-policies/) | [MGR-REQ-001~005](../02-services/manager/07-validation/) · MFA, 위임, 프로젝트와 감사 권한 |
@@ -36,7 +36,7 @@
 
 | 우선 검토 항목 | 확정된 범위 | 추가로 결정할 사항 |
 |---|---|---|
-| 사용자 지정 역할 | 고객사 관리자가 [기본 역할 복제 또는 빈 역할 생성](access-control.md#사용자-지정-역할-생성) 후 독립적으로 수정 | 지정 가능한 권한의 상한과 사용 중인 역할을 삭제할 때의 처리 |
+| 사용자 지정 역할 | 고객사 관리자가 [기본 역할 복제 또는 빈 역할 생성](access-control.md#사용자-지정-역할-생성) 후 [공통 상한](access-control.md#사용자-지정-역할-권한-상한) 안에서 독립적으로 수정 | 사용 중인 역할을 삭제할 때의 처리 |
 | 인증 세부 기준 | 필수 MFA 대상과 회수 즉시 반영 | 세션 만료 시간, MFA 복구 절차, Developers 추가 인증 대상 작업 |
 | 외부 연동 | 사용자 권한과 API Key 권한 분리 | 키에 허용할 데이터 범위의 설정 단위 |
 

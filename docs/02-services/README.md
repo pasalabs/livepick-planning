@@ -2,7 +2,7 @@
 
 [서비스별 사용자와 기능](../00-overview/service-structure.md) · [사용자 역할](../01-common/user-roles.md)
 
-- [Admin](admin/) — 고객사·계약·요금제·사용량 및 시스템 관리
+- [Admin](admin/) — 고객사·계약·요금제·사용량 및 시스템 관리. 1차에는 고객사 관리·수집·검수·배포 업무도 제공
 - [Manager](manager/) — 조직·권한 관리, 콘텐츠 수집 및 AI 분석 관리
 - [CMS](cms/) — 콘텐츠 관리·검수·승인·배포
 - [Studio](studio/) — 콘텐츠 제작·편집

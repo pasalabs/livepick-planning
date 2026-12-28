@@ -1,6 +1,6 @@
 # LivePick Studio · H리그 1차 개발 전달
 
-[H리그 1차 기획](../README.md)
+[H리그 1차 기획](../README.md) · [개발 WBS 16건](13-development-wbs.md)
 
 [화면 지도](https://www.figma.com/design/MGWvlrr1alQzP77StwgKxp/LivePick-Studio?node-id=134-446) · [개발 전달](https://www.figma.com/design/MGWvlrr1alQzP77StwgKxp/LivePick-Studio?node-id=158-1979) · [상태별 화면](https://www.figma.com/design/MGWvlrr1alQzP77StwgKxp/LivePick-Studio?node-id=158-1734) · [인수 QA](https://www.figma.com/design/MGWvlrr1alQzP77StwgKxp/LivePick-Studio?node-id=148-537)
 

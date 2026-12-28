@@ -6,6 +6,7 @@ H리그 담당자가 경기 진행 중이나 종료 후에 필요한 장면을 �
 
 로그인 → 경기 목록 → 경기 상세 → 내 다운로드 순으로 이용한다. Studio 공통 요구사항 중 H리그에 별도로 정한 범위는 이 문서를 따른다. 합본, 템플릿 적용, 자동 크롭은 1차에서 제외한다.
 
+- [개발 전달용 화면별 상세 명세서](design-handoff/README.md) — 공통 이동, 로그인, 경기 목록, 경기 상세, 타임라인, 다운로드, 오류 복구, 단축키
 - [Figma 화면 지도](https://www.figma.com/design/MGWvlrr1alQzP77StwgKxp/LivePick-Studio?node-id=134-446) · [화면별 개발 기준](https://www.figma.com/design/MGWvlrr1alQzP77StwgKxp/LivePick-Studio?node-id=148-536) · [타임라인 동작](https://www.figma.com/design/MGWvlrr1alQzP77StwgKxp/LivePick-Studio?node-id=154-536) · [인수 검수](https://www.figma.com/design/MGWvlrr1alQzP77StwgKxp/LivePick-Studio?node-id=148-537)
 - Figma의 30fps와 단계별 탐색은 시연 예시다. 실제 서비스는 원본 프레임레이트와 재생 가능한 영상 범위를 기준으로 동작한다.
 

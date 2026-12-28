@@ -1,6 +1,6 @@
 # H리그 Studio 1차 · 개발 작업 분해표
 
-2026-12-28 · 적용 대상은 H리그 Studio 1차다. [개발 전달 패키지](README.md) · [확정 범위](../README.md) · [공통 요구사항](../../../02-services/studio/02-requirements/README.md)
+2026-12-28 · 적용 대상은 H리그 Studio 1차다. [개발 전달 패키지](README.md) · [확정 범위](../README.md) · [공통 요구사항](../../../02-services/studio/02-requirements/README.md) · [총괄 이슈](https://github.com/pasalabs/livepick-planning/issues/1)
 
 **확정 범위**는 단일 이벤트 선택부터 개별 MP4 저장까지다. 공통 요구사항은 관련 동작만 참조한다. 합본·템플릿·자동 크롭·추적 보정은 제외한다.
 

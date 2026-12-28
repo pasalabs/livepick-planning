@@ -1,0 +1,836 @@
+{
+  "meta": {
+    "product": "LivePick Studio",
+    "scope": "H리그 1차",
+    "source": "https://www.figma.com/design/MGWvlrr1alQzP77StwgKxp/LivePick-Studio?node-id=158-1886",
+    "screens": [
+      "158:2",
+      "158:29",
+      "158:489",
+      "158:700",
+      "158:868",
+      "158:895",
+      "158:1355",
+      "158:1566"
+    ],
+    "format": "CSS values · --lp- prefix · explicit viewport profiles",
+    "componentNodes": {
+      "login-photo": [
+        "158:3",
+        "158:869"
+      ],
+      "login-form": [
+        "158:9",
+        "158:875"
+      ],
+      "login-input": [
+        "158:14",
+        "158:880"
+      ],
+      "login-submit": [
+        "158:19",
+        "158:885"
+      ],
+      "header": [
+        "158:30",
+        "158:896"
+      ],
+      "avatar": [
+        "158:40",
+        "158:906"
+      ],
+      "nav-current": [
+        "158:38",
+        "158:904"
+      ],
+      "match-filter": [
+        "158:48",
+        "158:914"
+      ],
+      "match-search": [
+        "158:64",
+        "158:930"
+      ],
+      "match-search-button": [
+        "158:66",
+        "158:932"
+      ],
+      "match-table": [
+        "158:70",
+        "158:936"
+      ],
+      "match-head": [
+        "158:71",
+        "158:937"
+      ],
+      "match-row": [
+        "158:81",
+        "158:947"
+      ],
+      "match-badge": [
+        "158:82",
+        "158:948"
+      ],
+      "match-info": [
+        "158:92",
+        "158:958"
+      ],
+      "match-edit": [
+        "158:96",
+        "158:962"
+      ],
+      "editor-header": [
+        "158:490",
+        "158:1356"
+      ],
+      "editor-status": [
+        "158:497",
+        "158:1363"
+      ],
+      "editor-events": [
+        "158:503",
+        "158:1369"
+      ],
+      "editor-content": [
+        "158:578",
+        "158:1444"
+      ],
+      "event-filter": [
+        "158:513",
+        "158:1379"
+      ],
+      "event-card": [
+        "158:532",
+        "158:1398"
+      ],
+      "event-selected": [
+        "158:543",
+        "158:1409"
+      ],
+      "event-thumbnail": [
+        "158:533",
+        "158:1399"
+      ],
+      "event-badge": [
+        "158:541",
+        "158:1407"
+      ],
+      "preview": [
+        "158:581",
+        "158:1447"
+      ],
+      "play": [
+        "158:587",
+        "158:1453"
+      ],
+      "timeline": [
+        "158:591",
+        "158:1457"
+      ],
+      "selection": [
+        "158:618",
+        "158:1484"
+      ],
+      "playhead": [
+        "158:621",
+        "158:1487"
+      ],
+      "handle": [
+        "158:622",
+        "158:1488"
+      ],
+      "ai-mark": [
+        "158:680",
+        "158:1546"
+      ],
+      "zoom": [
+        "158:686",
+        "158:1552"
+      ],
+      "step": [
+        "158:636",
+        "158:1502"
+      ],
+      "timecode": [
+        "158:640",
+        "158:1506"
+      ],
+      "set-point": [
+        "158:670",
+        "158:1536"
+      ],
+      "restore": [
+        "158:654",
+        "158:1520"
+      ],
+      "request": [
+        "158:651",
+        "158:1517"
+      ],
+      "download-tabs": [
+        "158:811",
+        "158:1677"
+      ],
+      "download-search": [
+        "158:832",
+        "158:1698"
+      ],
+      "download-toolbar": [
+        "158:718",
+        "158:1584"
+      ],
+      "download-bulk": [
+        "158:725",
+        "158:1591"
+      ],
+      "download-table": [
+        "158:733",
+        "158:1599"
+      ],
+      "download-head": [
+        "158:734",
+        "158:1600"
+      ],
+      "download-row": [
+        "158:742",
+        "158:1608"
+      ],
+      "download-check": [
+        "158:749",
+        "158:1615"
+      ],
+      "download-status": [
+        "158:752",
+        "158:1618"
+      ],
+      "download-file": [
+        "158:754",
+        "158:1620"
+      ],
+      "download-retry": [
+        "158:801",
+        "158:1667"
+      ]
+    },
+    "typeNodes": {
+      "hero": [
+        "158:7",
+        "158:873"
+      ],
+      "login-title": [
+        "158:11",
+        "158:877"
+      ],
+      "login-label": [
+        "158:13",
+        "158:879"
+      ],
+      "input": [
+        "158:15",
+        "158:881"
+      ],
+      "login-action": [
+        "158:20",
+        "158:886"
+      ],
+      "nav": [
+        "158:34",
+        "158:900"
+      ],
+      "match-title": [
+        "158:45",
+        "158:911"
+      ],
+      "match-count": [
+        "158:46",
+        "158:912"
+      ],
+      "filter-label": [
+        "158:49",
+        "158:915"
+      ],
+      "filter-value": [
+        "158:50",
+        "158:916"
+      ],
+      "search": [
+        "158:65",
+        "158:931"
+      ],
+      "table-head": [
+        "158:72",
+        "158:938"
+      ],
+      "match-date": [
+        "158:84",
+        "158:950"
+      ],
+      "match-action": [
+        "158:97",
+        "158:963"
+      ],
+      "match-status": [
+        "158:83",
+        "158:949"
+      ],
+      "editor-heading": [
+        "158:504",
+        "158:1370"
+      ],
+      "event-title": [
+        "158:546",
+        "158:1412"
+      ],
+      "event-meta": [
+        "158:547",
+        "158:1413"
+      ],
+      "preview-title": [
+        "158:579",
+        "158:1445"
+      ],
+      "frame": [
+        "158:589",
+        "158:1455"
+      ],
+      "timecode": [
+        "158:641",
+        "158:1507"
+      ],
+      "request": [
+        "158:652",
+        "158:1518"
+      ],
+      "ruler": [
+        "158:681",
+        "158:1547"
+      ],
+      "download-title": [
+        "158:716",
+        "158:1582"
+      ],
+      "download-caption": [
+        "158:717",
+        "158:1583"
+      ],
+      "download-head": [
+        "158:737",
+        "158:1603"
+      ],
+      "download-event": [
+        "158:745",
+        "158:1611"
+      ],
+      "download-range": [
+        "158:746",
+        "158:1612"
+      ],
+      "download-action": [
+        "158:755",
+        "158:1621"
+      ],
+      "download-status": [
+        "158:753",
+        "158:1619"
+      ],
+      "download-error": [
+        "158:799",
+        "158:1665"
+      ]
+    }
+  },
+  "common": {
+    "color-brand": "#00816B",
+    "color-primary": "#47F0C4",
+    "color-positive": "#00765E",
+    "color-light": "#E0FAF2",
+    "color-dark": "#091012",
+    "color-panel": "#141C20",
+    "color-tile": "#1C262B",
+    "color-line": "#303B40",
+    "color-active": "#123D36",
+    "color-hint": "#B2C0C6",
+    "color-white": "#FFFFFF",
+    "color-ink": "#102023",
+    "color-muted": "#526469",
+    "color-border": "#DAE3E3",
+    "color-paper": "#F3F6F6",
+    "color-red": "#D52E45",
+    "color-accent": "#00B893",
+    "local-login-photo": "#191D29",
+    "local-video-placeholder": "#151B27",
+    "local-warning-bg": "#382D20",
+    "local-warning-fg": "#FFCC80",
+    "local-recording-bg": "#000000",
+    "font-family": "\"Noto Sans KR\", sans-serif",
+    "weight-regular": "400",
+    "weight-bold": "700",
+    "weight-black": "900",
+    "outside-opacity": "0.55",
+    "login-overlay": "linear-gradient(180deg, rgb(3 19 21 / 65%) 0%, rgb(6 22 27 / 2%) 28%, rgb(7 26 32 / 10%) 54%, rgb(5 24 25 / 89%) 85%, #061416 100%)",
+    "shadow-match": "0 7px 22px 0 rgb(13 36 46 / 15%)",
+    "shadow-download": "0 8px 22px 0 rgb(0 31 38 / 18%)",
+    "type-hero-weight": "var(--lp-weight-black)",
+    "type-hero-tracking": "0em",
+    "type-login-title-weight": "var(--lp-weight-black)",
+    "type-login-title-line": "normal",
+    "type-login-title-tracking": "0em",
+    "type-login-label-weight": "var(--lp-weight-bold)",
+    "type-login-label-line": "normal",
+    "type-login-label-tracking": "0em",
+    "type-input-weight": "var(--lp-weight-regular)",
+    "type-input-line": "normal",
+    "type-input-tracking": "0em",
+    "type-login-action-weight": "var(--lp-weight-bold)",
+    "type-login-action-line": "normal",
+    "type-login-action-tracking": "0em",
+    "type-nav-weight": "var(--lp-weight-bold)",
+    "type-nav-line": "normal",
+    "type-nav-tracking": "0em",
+    "type-match-title-weight": "var(--lp-weight-bold)",
+    "type-match-title-line": "normal",
+    "type-match-title-tracking": "0em",
+    "type-match-count-weight": "var(--lp-weight-bold)",
+    "type-match-count-line": "normal",
+    "type-match-count-tracking": "0em",
+    "type-filter-label-weight": "var(--lp-weight-bold)",
+    "type-filter-label-line": "normal",
+    "type-filter-label-tracking": "0em",
+    "type-filter-value-weight": "var(--lp-weight-bold)",
+    "type-filter-value-line": "normal",
+    "type-filter-value-tracking": "0em",
+    "type-search-weight": "var(--lp-weight-regular)",
+    "type-search-line": "normal",
+    "type-search-tracking": "0em",
+    "type-table-head-weight": "var(--lp-weight-bold)",
+    "type-table-head-line": "normal",
+    "type-table-head-tracking": "0em",
+    "type-match-date-weight": "var(--lp-weight-regular)",
+    "type-match-date-line": "normal",
+    "type-match-date-tracking": "0em",
+    "type-match-action-weight": "var(--lp-weight-bold)",
+    "type-match-action-line": "normal",
+    "type-match-action-tracking": "0em",
+    "type-match-status-weight": "var(--lp-weight-bold)",
+    "type-match-status-line": "normal",
+    "type-match-status-tracking": "0em",
+    "type-editor-heading-weight": "var(--lp-weight-bold)",
+    "type-editor-heading-line": "normal",
+    "type-editor-heading-tracking": "-0.03em",
+    "type-event-title-weight": "var(--lp-weight-bold)",
+    "type-event-title-line": "normal",
+    "type-event-title-tracking": "0em",
+    "type-event-meta-weight": "var(--lp-weight-regular)",
+    "type-event-meta-line": "normal",
+    "type-event-meta-tracking": "0em",
+    "type-preview-title-weight": "var(--lp-weight-bold)",
+    "type-preview-title-line": "normal",
+    "type-preview-title-tracking": "0em",
+    "type-frame-weight": "var(--lp-weight-bold)",
+    "type-frame-line": "normal",
+    "type-frame-tracking": "0em",
+    "type-timecode-weight": "var(--lp-weight-bold)",
+    "type-timecode-line": "normal",
+    "type-timecode-tracking": "0em",
+    "type-request-weight": "var(--lp-weight-bold)",
+    "type-request-line": "normal",
+    "type-request-tracking": "0em",
+    "type-ruler-weight": "var(--lp-weight-bold)",
+    "type-ruler-line": "normal",
+    "type-ruler-tracking": "0em",
+    "type-download-title-weight": "var(--lp-weight-bold)",
+    "type-download-title-line": "normal",
+    "type-download-title-tracking": "0em",
+    "type-download-caption-weight": "var(--lp-weight-regular)",
+    "type-download-caption-line": "normal",
+    "type-download-caption-tracking": "0em",
+    "type-download-head-weight": "var(--lp-weight-bold)",
+    "type-download-head-line": "normal",
+    "type-download-head-tracking": "0em",
+    "type-download-event-weight": "var(--lp-weight-bold)",
+    "type-download-event-line": "normal",
+    "type-download-event-tracking": "0em",
+    "type-download-range-weight": "var(--lp-weight-regular)",
+    "type-download-range-line": "normal",
+    "type-download-range-tracking": "0em",
+    "type-download-action-weight": "var(--lp-weight-bold)",
+    "type-download-action-line": "normal",
+    "type-download-action-tracking": "0em",
+    "type-download-status-weight": "var(--lp-weight-bold)",
+    "type-download-status-line": "normal",
+    "type-download-status-tracking": "0em",
+    "type-download-error-weight": "var(--lp-weight-bold)",
+    "type-download-error-line": "normal",
+    "type-download-error-tracking": "0em"
+  },
+  "themes": {
+    "light": {
+      "ui-canvas": "var(--lp-color-paper)",
+      "ui-surface": "var(--lp-color-white)",
+      "ui-control": "var(--lp-color-white)",
+      "ui-text": "var(--lp-color-ink)",
+      "ui-secondary": "var(--lp-color-muted)",
+      "ui-border": "var(--lp-color-border)",
+      "ui-action": "var(--lp-color-brand)",
+      "ui-on-action": "var(--lp-color-white)",
+      "ui-selected": "var(--lp-color-light)",
+      "ui-selected-text": "var(--lp-color-positive)"
+    },
+    "dark": {
+      "ui-canvas": "var(--lp-color-dark)",
+      "ui-surface": "var(--lp-color-panel)",
+      "ui-control": "var(--lp-color-tile)",
+      "ui-text": "var(--lp-color-white)",
+      "ui-secondary": "var(--lp-color-hint)",
+      "ui-border": "var(--lp-color-line)",
+      "ui-action": "var(--lp-color-primary)",
+      "ui-on-action": "var(--lp-color-ink)",
+      "ui-selected": "var(--lp-color-active)",
+      "ui-selected-text": "var(--lp-color-primary)"
+    }
+  },
+  "profiles": {
+    "1280": {
+      "login-photo-width": "656px",
+      "login-photo-height": "688px",
+      "login-photo-radius": "13.333px",
+      "login-form-width": "357.333px",
+      "login-input-width": "354.667px",
+      "login-input-height": "48px",
+      "login-input-radius": "6px",
+      "login-input-stroke": "0.667px",
+      "login-submit-width": "354.667px",
+      "login-submit-height": "50.667px",
+      "login-submit-radius": "6px",
+      "header-height": "58.667px",
+      "avatar-width": "30.667px",
+      "avatar-height": "30.667px",
+      "nav-current-height": "3.333px",
+      "match-filter-height": "41.333px",
+      "match-filter-radius": "6px",
+      "match-filter-stroke": "1px",
+      "match-search-width": "241.333px",
+      "match-search-height": "41.333px",
+      "match-search-radius": "6px",
+      "match-search-stroke": "1px",
+      "match-search-button-width": "73.333px",
+      "match-search-button-height": "41.333px",
+      "match-search-button-radius": "5.333px",
+      "match-table-width": "1176px",
+      "match-table-radius": "9.333px",
+      "match-head-height": "38.667px",
+      "match-row-height": "53.333px",
+      "match-badge-width": "86.667px",
+      "match-badge-height": "26.667px",
+      "match-badge-radius": "13.333px",
+      "match-info-width": "53.333px",
+      "match-info-height": "30.667px",
+      "match-info-radius": "5.333px",
+      "match-edit-width": "73.333px",
+      "match-edit-height": "30.667px",
+      "match-edit-radius": "5.333px",
+      "editor-header-height": "56px",
+      "editor-status-width": "153.333px",
+      "editor-status-height": "37.333px",
+      "editor-status-radius": "6px",
+      "editor-status-stroke": "0.667px",
+      "editor-events-width": "340.667px",
+      "editor-events-height": "630.667px",
+      "editor-events-radius": "9.333px",
+      "editor-events-stroke": "0.667px",
+      "editor-content-width": "891.333px",
+      "editor-content-height": "630.667px",
+      "editor-content-radius": "9.333px",
+      "editor-content-stroke": "0.667px",
+      "event-filter-height": "36px",
+      "event-filter-radius": "5.333px",
+      "event-card-width": "319.333px",
+      "event-card-height": "98.667px",
+      "event-card-radius": "7.333px",
+      "event-selected-stroke": "1.333px",
+      "event-thumbnail-width": "96.667px",
+      "event-thumbnail-height": "64px",
+      "event-thumbnail-radius": "5.333px",
+      "event-badge-width": "76.667px",
+      "event-badge-height": "24.667px",
+      "event-badge-radius": "4px",
+      "preview-height": "370.667px",
+      "play-width": "48px",
+      "play-height": "39.333px",
+      "play-radius": "6px",
+      "timeline-width": "852px",
+      "timeline-height": "45.333px",
+      "timeline-radius": "4px",
+      "selection-stroke": "2px",
+      "playhead-width": "2.667px",
+      "handle-width": "49.333px",
+      "handle-height": "45.333px",
+      "handle-radius": "4px",
+      "ai-mark-width": "2px",
+      "ai-mark-height": "17.333px",
+      "zoom-width": "34.667px",
+      "zoom-height": "23.333px",
+      "zoom-radius": "5.333px",
+      "step-width": "58px",
+      "step-height": "43.333px",
+      "step-radius": "6px",
+      "timecode-width": "98px",
+      "timecode-height": "43.333px",
+      "timecode-radius": "6px",
+      "timecode-stroke": "0.667px",
+      "set-point-width": "161.333px",
+      "set-point-height": "31.333px",
+      "set-point-radius": "5.333px",
+      "restore-width": "92px",
+      "restore-height": "43.333px",
+      "restore-radius": "6px",
+      "request-width": "222px",
+      "request-height": "54.667px",
+      "request-radius": "6px",
+      "download-tabs-width": "493.333px",
+      "download-tabs-height": "42.667px",
+      "download-tabs-radius": "7.333px",
+      "download-search-width": "385.333px",
+      "download-search-height": "42.667px",
+      "download-search-radius": "6.667px",
+      "download-search-stroke": "1px",
+      "download-toolbar-height": "61.333px",
+      "download-toolbar-radius": "8.667px",
+      "download-bulk-width": "216px",
+      "download-bulk-height": "44px",
+      "download-bulk-radius": "5.333px",
+      "download-table-width": "1136px",
+      "download-table-radius": "8px",
+      "download-head-height": "45.333px",
+      "download-row-height": "83.333px",
+      "download-check-width": "24px",
+      "download-check-height": "24px",
+      "download-check-radius": "4.667px",
+      "download-check-stroke": "1px",
+      "download-status-width": "80px",
+      "download-status-height": "30.667px",
+      "download-status-radius": "5.333px",
+      "download-file-width": "160px",
+      "download-file-height": "42px",
+      "download-file-radius": "5.333px",
+      "download-retry-width": "160px",
+      "download-retry-height": "42px",
+      "download-retry-radius": "5.333px",
+      "download-retry-stroke": "1px",
+      "type-hero-size": "48px",
+      "type-hero-line": "56.667px",
+      "type-login-title-size": "32px",
+      "type-login-label-size": "14px",
+      "type-input-size": "14.667px",
+      "type-login-action-size": "15.333px",
+      "type-nav-size": "14px",
+      "type-match-title-size": "25.333px",
+      "type-match-count-size": "16.667px",
+      "type-filter-label-size": "12px",
+      "type-filter-value-size": "13.333px",
+      "type-search-size": "13.333px",
+      "type-table-head-size": "12.667px",
+      "type-match-date-size": "12.667px",
+      "type-match-action-size": "12.667px",
+      "type-match-status-size": "12px",
+      "type-editor-heading-size": "19.333px",
+      "type-event-title-size": "14.667px",
+      "type-event-meta-size": "11.333px",
+      "type-preview-title-size": "16.667px",
+      "type-frame-size": "14px",
+      "type-timecode-size": "12px",
+      "type-request-size": "16.667px",
+      "type-ruler-size": "12px",
+      "type-download-title-size": "26px",
+      "type-download-caption-size": "12.667px",
+      "type-download-head-size": "13.333px",
+      "type-download-event-size": "15.333px",
+      "type-download-range-size": "13.333px",
+      "type-download-action-size": "13.333px",
+      "type-download-status-size": "12.667px",
+      "type-download-error-size": "14px",
+      "space-login-inset": "16px",
+      "space-match-inset": "52px",
+      "space-match-filter-gap": "9.333px",
+      "space-match-table-gap": "16.667px",
+      "space-editor-inset": "16px",
+      "space-editor-gap": "16px",
+      "space-event-inset": "10.668px",
+      "space-event-gap": "6.666px",
+      "space-timeline-inset": "19.332px",
+      "space-download-inset": "72px",
+      "space-download-table-gap": "13.333px"
+    },
+    "1920": {
+      "login-photo-width": "984px",
+      "login-photo-height": "1032px",
+      "login-photo-radius": "20px",
+      "login-form-width": "536px",
+      "login-input-width": "532px",
+      "login-input-height": "72px",
+      "login-input-radius": "9px",
+      "login-input-stroke": "1px",
+      "login-submit-width": "532px",
+      "login-submit-height": "76px",
+      "login-submit-radius": "9px",
+      "header-height": "88px",
+      "avatar-width": "46px",
+      "avatar-height": "46px",
+      "nav-current-height": "5px",
+      "match-filter-height": "62px",
+      "match-filter-radius": "9px",
+      "match-filter-stroke": "1px",
+      "match-search-width": "362px",
+      "match-search-height": "62px",
+      "match-search-radius": "9px",
+      "match-search-stroke": "1px",
+      "match-search-button-width": "110px",
+      "match-search-button-height": "62px",
+      "match-search-button-radius": "8px",
+      "match-table-width": "1764px",
+      "match-table-radius": "14px",
+      "match-head-height": "58px",
+      "match-row-height": "80px",
+      "match-badge-width": "130px",
+      "match-badge-height": "40px",
+      "match-badge-radius": "20px",
+      "match-info-width": "80px",
+      "match-info-height": "46px",
+      "match-info-radius": "8px",
+      "match-edit-width": "110px",
+      "match-edit-height": "46px",
+      "match-edit-radius": "8px",
+      "editor-header-height": "84px",
+      "editor-status-width": "230px",
+      "editor-status-height": "56px",
+      "editor-status-radius": "9px",
+      "editor-status-stroke": "1px",
+      "editor-events-width": "511px",
+      "editor-events-height": "946px",
+      "editor-events-radius": "14px",
+      "editor-events-stroke": "1px",
+      "editor-content-width": "1337px",
+      "editor-content-height": "946px",
+      "editor-content-radius": "14px",
+      "editor-content-stroke": "1px",
+      "event-filter-height": "54px",
+      "event-filter-radius": "8px",
+      "event-card-width": "479px",
+      "event-card-height": "148px",
+      "event-card-radius": "11px",
+      "event-selected-stroke": "2px",
+      "event-thumbnail-width": "145px",
+      "event-thumbnail-height": "96px",
+      "event-thumbnail-radius": "8px",
+      "event-badge-width": "115px",
+      "event-badge-height": "37px",
+      "event-badge-radius": "6px",
+      "preview-height": "556px",
+      "play-width": "72px",
+      "play-height": "59px",
+      "play-radius": "9px",
+      "timeline-width": "1278px",
+      "timeline-height": "68px",
+      "timeline-radius": "6px",
+      "selection-stroke": "3px",
+      "playhead-width": "4px",
+      "handle-width": "74px",
+      "handle-height": "68px",
+      "handle-radius": "6px",
+      "ai-mark-width": "3px",
+      "ai-mark-height": "26px",
+      "zoom-width": "52px",
+      "zoom-height": "35px",
+      "zoom-radius": "8px",
+      "step-width": "87px",
+      "step-height": "65px",
+      "step-radius": "9px",
+      "timecode-width": "147px",
+      "timecode-height": "65px",
+      "timecode-radius": "9px",
+      "timecode-stroke": "1px",
+      "set-point-width": "242px",
+      "set-point-height": "47px",
+      "set-point-radius": "8px",
+      "restore-width": "138px",
+      "restore-height": "65px",
+      "restore-radius": "9px",
+      "request-width": "333px",
+      "request-height": "82px",
+      "request-radius": "9px",
+      "download-tabs-width": "740px",
+      "download-tabs-height": "64px",
+      "download-tabs-radius": "11px",
+      "download-search-width": "578px",
+      "download-search-height": "64px",
+      "download-search-radius": "10px",
+      "download-search-stroke": "1px",
+      "download-toolbar-height": "92px",
+      "download-toolbar-radius": "13px",
+      "download-bulk-width": "324px",
+      "download-bulk-height": "66px",
+      "download-bulk-radius": "8px",
+      "download-table-width": "1704px",
+      "download-table-radius": "12px",
+      "download-head-height": "68px",
+      "download-row-height": "125px",
+      "download-check-width": "36px",
+      "download-check-height": "36px",
+      "download-check-radius": "7px",
+      "download-check-stroke": "1.5px",
+      "download-status-width": "120px",
+      "download-status-height": "46px",
+      "download-status-radius": "8px",
+      "download-file-width": "240px",
+      "download-file-height": "63px",
+      "download-file-radius": "8px",
+      "download-retry-width": "240px",
+      "download-retry-height": "63px",
+      "download-retry-radius": "8px",
+      "download-retry-stroke": "1px",
+      "type-hero-size": "72px",
+      "type-hero-line": "85px",
+      "type-login-title-size": "48px",
+      "type-login-label-size": "21px",
+      "type-input-size": "22px",
+      "type-login-action-size": "23px",
+      "type-nav-size": "21px",
+      "type-match-title-size": "38px",
+      "type-match-count-size": "25px",
+      "type-filter-label-size": "18px",
+      "type-filter-value-size": "20px",
+      "type-search-size": "20px",
+      "type-table-head-size": "19px",
+      "type-match-date-size": "19px",
+      "type-match-action-size": "19px",
+      "type-match-status-size": "18px",
+      "type-editor-heading-size": "29px",
+      "type-event-title-size": "22px",
+      "type-event-meta-size": "17px",
+      "type-preview-title-size": "25px",
+      "type-frame-size": "21px",
+      "type-timecode-size": "18px",
+      "type-request-size": "25px",
+      "type-ruler-size": "18px",
+      "type-download-title-size": "39px",
+      "type-download-caption-size": "19px",
+      "type-download-head-size": "20px",
+      "type-download-event-size": "23px",
+      "type-download-range-size": "20px",
+      "type-download-action-size": "20px",
+      "type-download-status-size": "19px",
+      "type-download-error-size": "21px",
+      "space-login-inset": "24px",
+      "space-match-inset": "78px",
+      "space-match-filter-gap": "14px",
+      "space-match-table-gap": "25px",
+      "space-editor-inset": "24px",
+      "space-editor-gap": "24px",
+      "space-event-inset": "16px",
+      "space-event-gap": "10px",
+      "space-timeline-inset": "29px",
+      "space-download-inset": "108px",
+      "space-download-table-gap": "20px"
+    }
+  }
+}

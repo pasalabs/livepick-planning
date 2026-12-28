@@ -8,7 +8,7 @@
 
 ## 디자인 시스템과 구현 파일
 
-[적용 가이드](01-design-system.md) · [컴포넌트별 치수와 상태](components.md) · [토큰 JSON](design-tokens.json) · [CSS 변수](variables.css)
+[적용 가이드](01-design-system.md) · [컴포넌트별 치수와 상태](components.md) · [토큰 JSON](design-tokens.json) · [CSS 변수](variables.css) · [디자인 리소스](assets/README.md)
 
 실제 제품 화면 8개를 기준으로 측정했다. 기본 CSS는 1920 라이트이며 1280은 `data-lp-profile="1280"`, 편집기는 `data-lp-theme="dark"`로 선택한다.
 

@@ -1,0 +1,116 @@
+{
+  "figma": "MGWvlrr1alQzP77StwgKxp",
+  "production": [
+    {
+      "path": "production/brand/livepick-symbol.svg",
+      "source": [
+        "80:25"
+      ],
+      "usage": "독립 심볼",
+      "viewBox": "0 0 44 44"
+    },
+    {
+      "path": "production/brand/livepick-studio-header.svg",
+      "source": [
+        "158:37",
+        "158:31",
+        "158:32"
+      ],
+      "usage": "밝은 헤더",
+      "viewBox": "0 0 254 50"
+    },
+    {
+      "path": "production/brand/livepick-studio-login.svg",
+      "source": [
+        "158:21",
+        "158:10"
+      ],
+      "usage": "공통 인증 폼",
+      "viewBox": "0 0 226 35"
+    },
+    {
+      "path": "production/icons/search.svg",
+      "source": [
+        "158:833",
+        "158:834"
+      ],
+      "usage": "경기명 검색",
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "path": "production/icons/chevron-left.svg",
+      "source": "glyph-redraw",
+      "usage": "‹",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "path": "production/icons/chevron-right.svg",
+      "source": "glyph-redraw",
+      "usage": "›",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "path": "production/icons/caret.svg",
+      "source": "glyph-redraw",
+      "usage": "▾",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "path": "production/icons/play.svg",
+      "source": "glyph-redraw",
+      "usage": "▶",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "path": "production/icons/pause.svg",
+      "source": "supplement",
+      "usage": "재생 중",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "path": "production/icons/minus.svg",
+      "source": "glyph-redraw",
+      "usage": "−",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "path": "production/icons/plus.svg",
+      "source": "glyph-redraw",
+      "usage": "＋",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "path": "production/icons/download.svg",
+      "source": "glyph-redraw",
+      "usage": "↓",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "path": "production/icons/close.svg",
+      "source": "glyph-redraw",
+      "usage": "×",
+      "viewBox": "0 0 24 24"
+    },
+    {
+      "path": "production/icons/check.svg",
+      "source": "glyph-redraw",
+      "usage": "✓",
+      "viewBox": "0 0 24 24"
+    }
+  ],
+  "testOnly": [
+    {
+      "path": "test/handball-1.jpg",
+      "width": 1536,
+      "height": 864,
+      "gitBlob": "a0e2ad988780d7fef8dacc859b2cca91925b4898"
+    },
+    {
+      "path": "test/handball-2.jpg",
+      "width": 1536,
+      "height": 864,
+      "gitBlob": "28444693675a9a76926758b42cf4f57074909d03"
+    }
+  ],
+  "placements": "test/crops.json"
+}
